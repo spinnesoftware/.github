@@ -1,6 +1,6 @@
 # Spinne Software
 
-We’re an independent software studio in Rome, Italy. We build and run our own software products.
+We’re an independent software studio in Rome, Italy. We build our own products and are open to developing new ones with companies.
 
 ## Sparkle
 
